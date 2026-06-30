@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 250px;
+      padding: 12px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #ffffff;
+      color: #333333;
+      margin: 0;
+    }
+    h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-size: 14pt;
+      color: #1a73e8;
+    }
+    .form-group {
+      margin-bottom: 10px;
+    }
+    label {
+      display: block;
+      font-size: 9pt;
+      font-weight: bold;
+      margin-bottom: 4px;
+      color: #5f6368;
+    }
+    input[type="text"] {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 8px;
+      border: 1px solid #dadce0;
+      border-radius: 4px;
+      font-size: 10pt;
+    }
+    input[type="text"]:focus {
+      outline: none;
+      border-color: #1a73e8;
+    }
+    .emoji-row {
+      display: flex;
+      gap: 6px;
+      margin-top: 4px;
+    }
+    .emoji-btn {
+      flex: 1;
+      padding: 6px 0;
+      background: #f1f3f4;
+      border: 1px solid #dadce0;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 12pt;
+      text-align: center;
+      transition: background 0.2s;
+    }
+    .emoji-btn:hover, .emoji-btn.active {
+      background: #e8f0fe;
+      border-color: #1a73e8;
+    }
+    button#renameBtn {
+      width: 100%;
+      padding: 10px;
+      background-color: #1a73e8;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 10pt;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: background-color 0.2s;
+    }
+    button#renameBtn:hover {
+      background-color: #1557b0;
+    }
+    .footer {
+      margin-top: 10px;
+      font-size: 8pt;
+      color: #5f6368;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h3>Tab Renamer Pro</h3>
+  
+  <div class="form-group">
+    <label for="tabName">CUSTOM TITLE</label>
+    <input type="text" id="tabName" placeholder="Enter custom tab name...">
+  </div>
+
+  <div class="form-group">
+    <label>CUSTOM FAVICON (EMOJI)</label>
+    <div class="emoji-row">
+      <button class="emoji-btn" data-emoji="📌">📌</button>
+      <button class="emoji-btn" data-emoji="⚠️">⚠️</button>
+      <button class="emoji-btn" data-emoji="✅">✅</button>
+      <button class="emoji-btn" data-emoji="🚀">🚀</button>
+      <button class="emoji-btn" data-emoji="📝">📝</button>
+    </div>
+  </div>
+
+  <button id="renameBtn">Apply Changes</button>
+  
+  <div class="footer">🔒 Privacy First: 100% Local Storage</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

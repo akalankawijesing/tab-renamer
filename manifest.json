@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Custom Tab Renamer Pro",
+  "version": "1.0",
+  "description": "A privacy-first extension to rename tabs, customize favicons, and manage persistence.",
+  "permissions": ["activeTab", "scripting", "storage", "tabs"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
